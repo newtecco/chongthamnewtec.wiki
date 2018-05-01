@@ -1,0 +1,6 @@
+[sơn chống thấm alex](https://newtecco.com.vn/son-chong-tham-alex-co-tot-khong-danh-gia-son-alex) có tốt không? đánh giá sơn Alex. Đây cũng là câu hỏi được nhiều người quan tâm bởi đây là một thương hiệu sơn lớn đã có rất nhiều năm cung cấp sơn tại thị trường Việt Nam. Theo đánh giá chung thì Sơn chống thấm Alex từ lâu đã được nhiều người biết đến là dòng sơn với mức giá tầm trung mà chất lượng chống thấm tốt, màu sắc đẹp và bền màu cùng thời gian.
+![Sơn chống thấm Alex Prevent](https://newtecco.com.vn/sites/default/files/son_chong_tham_alex_co_tot_khong.jpg)
+
+Trong đó sơn chống thấm Alex là một trong những sản phẩm nổi bật của Sơn Alex, một thương hiệu sơn nổi tiếng hàng đầu tại Việt Nam. Alex phát triển mạnh các dòng sản phẩm về sơn tường, sơn đồ gỗ, sơn công nghiệp và sơn trang trí… Tuy mới có mặt tại thị trường Việt chưa lâu nhưng thương hiệu sơn này đã nhanh chóng chiếm lĩnh thị trường, tạo được lòng tin của nhiều khách hàng.
+
+Xem thêm các loại sơn khác tại: [https://newtecco.com.vn/ ](https://newtecco.com.vn/ )
